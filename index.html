@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çakma Whatsapp</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="login">
+            <span>Sohbete bağlanmak için isim girin.</span>
+            <input type="text" id="myName" placeholder="İsim Giriniz" autocomplete="off">
+            <button onclick="sohbeteBasla();"><i class="fa fa-comment"></i> Sohbete Başla</button>
+        </div>
+
+        <h2>Sohbet</h2>
+        <ul id="messages" class="messages"></ul>
+
+        <div class="input">
+            <input type="text" id="myInput" placeholder="Mesaj yazın">
+            <button onclick="mesajGönder();"><i class="fa fa-paper-plane"></i></button>
+        </div>
+
+        <!-- Admin butonu -->
+        <button onclick="adminTemizle()" style="background:red;color:white;margin-top:10px;padding:5px 10px;border:none;border-radius:5px;">
+          Sohbetleri Sil (Admin)
+        </button>
+    </div>
+
+    
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
